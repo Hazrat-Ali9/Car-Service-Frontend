@@ -1,5 +1,5 @@
 /* eslint-disable react/prop-types */
-// Service
+// service js
 import { useEffect, useState } from "react";
 import api from "../../util/Api";
 import { Link } from "react-router-dom";

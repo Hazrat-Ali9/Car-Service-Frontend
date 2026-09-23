@@ -3,7 +3,7 @@ import { Link, NavLink } from "react-router-dom";
 import { auth } from '../../Auth/firebase.config';
 import Loader from '../../Loader/Loader';
 const Navbar = () => {
-
+// navbar js
     return (
         <div>
             <div className="navbar-area fixed-top">
